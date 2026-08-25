@@ -1,3 +1,5 @@
+
+
 # YTables
 
 Markup and markdown formatting for Julia DataFrames
@@ -88,3 +90,5 @@ latex(form)
 ```
 
 [![Build Status](https://travis-ci.org/farrellm/YTables.jl.png)](https://travis-ci.org/farrellm/YTables.jl)
+
+The YTables.jl package is licensed under the MIT Expat License; see [LICENSE.md](LICENSE.md).
